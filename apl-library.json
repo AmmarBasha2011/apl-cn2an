@@ -1,0 +1,20 @@
+{
+  "name": "cn2an",
+  "package": "cn2an",
+  "version": "1.0.0",
+  "title": "مكتبة cn2an — مكتبة cn2an للغة APL للغة APL",
+  "description": "مكتبة cn2an للغة APL. كلمات عربية للغة APL تلف حزمة cn2an.",
+  "entry": "cn2an_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cn2an"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cn2an"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cn2an"
+}
